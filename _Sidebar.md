@@ -1,5 +1,5 @@
 * [Hardware]()
-* [Electronis]()
+* [Electronics]()
   * [Process]()
 * [Software]()
   * [Vision]()
