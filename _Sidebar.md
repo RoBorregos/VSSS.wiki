@@ -3,7 +3,7 @@
   * [Process]()
 * [Software]()
   * [Vision]()
-  * [Strategy]()
+  * [Strategy](https://github.com/RoBorregos/VSSS/wiki/Strategy)
   * [Path-Planning]()
   * [Control Systems]()
   * [Integration]()
