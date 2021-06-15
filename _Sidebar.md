@@ -1,7 +1,6 @@
 * [Hardware]()
 * [Electronis]()
   * [Process]()
-
 * [Software]()
   * [Vision]()
   * [Strategy]()
