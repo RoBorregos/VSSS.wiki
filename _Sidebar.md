@@ -4,7 +4,7 @@
 * [Software]()
   * [Vision](https://github.com/RoBorregos/VSSS/wiki/Vision)
   * [Strategy](https://github.com/RoBorregos/VSSS/wiki/Strategy)
-  * [Path-Planning]()
+  * [Path-Planning](https://github.com/RoBorregos/VSSS/wiki/Path-Planning)
   * [Control Systems]()
   * [Integration](https://github.com/RoBorregos/VSSS/wiki/Integration)
    
