@@ -3,4 +3,4 @@ The Control System project is essential to see results from the other software a
 ![Vsss Field](https://th.bing.com/th/id/R157f74b4d59311c86d3a665c2e9c2b09?rik=5mpk4M0HaHPuvA&pid=ImgRaw)
 
 ## Acual State
-Right now the robot is capable of obtaining the speeds and generating a desired movement towards the ball
+Right now the robot is capable of obtaining the speeds and generating a desired movement towards the ball and we see the movements through out a simulator
