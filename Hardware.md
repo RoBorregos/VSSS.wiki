@@ -1,2 +1,2 @@
 Hardware
-![Vsss Robot](./Pictures/vsss.jpeg)
+![Vsss Robot](C:\Users\t-miguele\Pictures)
