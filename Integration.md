@@ -22,7 +22,7 @@ And the process starts with the first one (from top to down), each one do its ow
 
 The architecture of the system should look something like this:
 
-<img src='./Images/VSSS_ROS_arqui.png' width='800'>
+<img src='./Images/VSSS_ROS_Arqui.png' width='800'>
 
 Also we defined a state machine that represent how the nodes would need to communicate and process information:
 
