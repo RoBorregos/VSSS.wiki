@@ -1,2 +1,2 @@
 Hardware
-![Vsss Robot](./pictures/vsss.jpeg)
+![Vsss Robot](vsss.jpeg)
