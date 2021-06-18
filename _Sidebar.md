@@ -1,10 +1,10 @@
 * [Hardware]()
-* [Electronics]()
+* [Electronics](https://github.com/RoBorregos/VSSS/wiki/Electronics)
   * [Process]()
 * [Software]()
   * [Vision]()
   * [Strategy](https://github.com/RoBorregos/VSSS/wiki/Strategy)
   * [Path-Planning]()
   * [Control Systems]()
-  * [Integration]()
+  * [Integration](https://github.com/RoBorregos/VSSS/wiki/Integration)
    
