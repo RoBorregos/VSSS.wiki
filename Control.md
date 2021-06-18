@@ -11,4 +11,4 @@ We see this movements through a simulator where we can see the motors speed and 
 ![Original Image](https://github.com/RoBorregos/VSSS/blob/Control/media/simulador.PNG)
 
 ## NEXT STEPS TO DO
-we still working on making the robot movements more precise adding the complete PID algorithm
+We still working on making the robot movements more precise adding the complete PID algorithm
