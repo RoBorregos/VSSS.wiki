@@ -3,7 +3,9 @@ The Control System project is essential to see results from the other software a
 
 ## Acual State
 Right now the robot is capable of obtaining the speeds and generating a desired movement towards the ball
+
 ![Original Image](https://github.com/RoBorregos/VSSS/blob/Control/media/Velocidades.PNG)
 
 We see this movements through a simulator where we can see the motors speed and how they interact with each other.
+
 ![Original Image](https://github.com/RoBorregos/VSSS/blob/Control/media/simulador.PNG)
