@@ -28,7 +28,7 @@ Also we defined a state machine that represent how the nodes would need to commu
 
 <img src='./Images/VSSS_State_machine.jpg' width='800'>
 
-Getting this high level analysis of the requirements planned, it was easier to figure out what is needed in a ROS2 Workspace.
+Getting this high level analysis of the requirements planned, it was easier to figure out what is needed in a ROS2 [Workspace](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html#background).
 
 <hr>
 
